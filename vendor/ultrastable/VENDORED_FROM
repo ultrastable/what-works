@@ -1,11 +1,11 @@
-ultrastable/ultrastable@0de46a79bc93a99e34edb3380dce7f03ed03d137
+ultrastable/ultrastable@58bee3f1d9a6d0f3c93924d8d492971ccafbbe8d
 seed/autonomy/repo-conformance.json -> vendor/ultrastable/autonomy/repo-conformance.json sha256:5e6fca003df948bf3490297863da3e5729e9dfa1606db86c8429f2e5fca44e13
 seed/worker/src/contract.js -> vendor/ultrastable/contract.js sha256:7aa41668f26c4193ce36f6b533e85aae4d9764a35793542cd8dbd6a4dece06bf
 workers/core/datagraph/index.js -> vendor/ultrastable/datagraph.js sha256:a22d4233a5ff5af7f379f97ad94e47a4b1547cf419eaee60895752426a08870c
 workers/core/kgraph/insight.js -> vendor/ultrastable/kgraph.js sha256:cce842f9a3ac2c26df18dabacbe3a2c97a61c99615ca9dbc6295be284e9718ae
 doctrine/models.json -> vendor/ultrastable/models.json sha256:576025923e4519c8ec9b12bb20cf16ab8f061e10b0c29e11f27a9c60f0aba44b
 seed/worker/src/promoqueue.js -> vendor/ultrastable/promoqueue.js sha256:da10b90d8d560a2e9195a4c4c637b7ca8a7ff0c52a3ac7a2a4a29eda864eba89
-doctrine/stakeholders.json -> vendor/ultrastable/stakeholders.json sha256:2c2db5627ecca745637f6aaa047789d97899159e468850da57f9354f91083331
+doctrine/stakeholders.json -> vendor/ultrastable/stakeholders.json sha256:3821c261f013dec46f9a3f612e73c5933bce0f0faba9118019ee356646003b5a
 seed/standards/system.schema.json -> vendor/ultrastable/standards/system.schema.json sha256:24ef9ba25ab3368af863c3926d0c214c5ee0d5ae3004bfdc241bbeb708efc79a
 doctrine/tenant-standard.json -> vendor/ultrastable/tenant-standard.json sha256:77b9083bc959da37267af4d589296be96d157f911aa5be3b18b7b8a2a20a58db
 seed/scripts/deprot.py -> vendor/ultrastable/tools/deprot.py sha256:913145b57ac061becf4ec1e102da8d6ba87ad5e712a3b42ed80821af5a874fe4

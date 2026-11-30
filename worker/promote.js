@@ -6,7 +6,7 @@ import { promoQueue } from "../vendor/ultrastable/promoqueue.js";
 import SH from "../vendor/ultrastable/stakeholders.json" with { type: "json" };
 import { PROGRAMMES, AREAS } from "./programmes.js";
 
-export const SITE = "https://what-works.ultrastable.org";
+export const SITE = "https://what-works.ultrastable.app";
 export const HOOK = "What Works runs on Ultrastable.";
 export const START = "2026-12-01", EVERY_DAYS = 2;
 

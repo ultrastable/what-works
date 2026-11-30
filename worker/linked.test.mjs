@@ -38,7 +38,7 @@ test('a programme page carries a schema.org ClaimReview with the computed verdic
   assert.ok(m, 'JSON-LD block present');
   const ld = JSON.parse(m[1]);
   assert.equal(ld['@type'], 'ClaimReview');
-  assert.equal(ld.url, 'https://what-works.ultrastable.org/p/' + p.id);
+  assert.equal(ld.url, 'https://what-works.ultrastable.app/p/' + p.id);
   assert.equal(ld.itemReviewed.appearance.length, p.trials.length);
   assert.ok(ld.reviewRating.alternateName);
   const r = claimReview({ ...p, where: 'Kenya' }, { verdict: 'works', strength: 'strong' }, { citations: { 0: { doi: '10.1/x' } }, settings: [{ id: 'kenya' }] });

@@ -489,7 +489,7 @@ export async function handle(req, env, now = Date.now(), ctx = null) {
   if (p === "/feed.json") return new Response(JSON.stringify(jsonFeed(await grades(db), await changes(db, 50))), { headers: { "content-type": "application/feed+json; charset=utf-8", "cache-control": "public, max-age=900" } });
   if (p === "/social-queue.json") return J(socialQueue(await grades(db), now));
   if (p === "/sitemap.xml") return new Response(sitemap(), { headers: { "content-type": "application/xml; charset=utf-8" } });
-  if (p === "/robots.txt") return new Response("User-agent: *\nAllow: /\nSitemap: https://what-works.ultrastable.org/sitemap.xml\n", { headers: { "content-type": "text/plain" } });
+  if (p === "/robots.txt") return new Response("User-agent: *\nAllow: /\nSitemap: https://what-works.ultrastable.app/sitemap.xml\n", { headers: { "content-type": "text/plain" } });
   if (!p.startsWith("/api/")) return html(notFound(), 404);
   return say("not_found", "There's nothing here.", 404);
 }

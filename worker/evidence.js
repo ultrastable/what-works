@@ -17,7 +17,7 @@ export const EVIDENCE = {
   leads_per_source: 5,
   timeout_ms: 10000,        // one slow index never holds the beat
   cool_minutes: 60,         // a source that answers 429 or 5xx is rested this long, so the loop never hammers a struggling index
-  ua: "what-works-evidence-loop/1 (+https://what-works.ultrastable.org/rubric)",
+  ua: "what-works-evidence-loop/1 (+https://what-works.ultrastable.app/rubric)",
   // QUERY-SCOPE-1: a programme's search since its last check should match tens or hundreds of works. On launch an unanchored query matched about
   // ten million. An index that reports more matches than this refuses the batch: nothing is stored and the error names the query and the count.
   max_hits: 20000

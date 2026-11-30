@@ -12,7 +12,7 @@ import { PROGRAMMES, AREAS } from "./programmes.js";
 import { DESIGNS, VERDICTS } from "./grade.js";
 import { COUNTRIES, INCOME, STRUCTURE, EXECUTIVE, REGIONS, countriesOf } from "./countries.js";
 
-export const SITE_URL = "https://what-works.ultrastable.org";
+export const SITE_URL = "https://what-works.ultrastable.app";
 // Outcome concepts: what a programme is graded on, grouped so programmes in different areas that aim at the same thing meet in the graph.
 export const OUTCOMES = {
   offending: { name: "Crime and offending", terms: ["offend", "crime", "criminal", "arrest", "justice", "delinquen"] },

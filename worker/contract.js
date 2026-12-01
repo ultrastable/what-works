@@ -22,6 +22,7 @@ export const SPEC = {
     { id: "data-graph", text: "The atlas also keeps a graph of all its records and reads it for hubs, bridges and records that connect to nothing.", page: "/connections", api: "/api/graph/insights" },
   ],
   internal: [
+    { path: "/api/outcomes", why: "COVERAGE-1: machine feed of this app's goal metrics for the platform's managers; each value is also shown on the home page or its own endpoint" },
     { path: "/api/guess", why: "write route for the guess buttons on a programme page (POST only); nothing to read" },
     { path: "/api/programmes.json", why: "alias of /api/programmes kept for older links; same body" },
     { path: "/api/programme/*", why: "one programme of /api/programmes by id (the graded statement's data); each programme page /p/<id> shows the same record" },

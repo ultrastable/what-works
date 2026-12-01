@@ -484,6 +484,12 @@ export async function handle(req, env, now = Date.now(), ctx = null) {
   if (p === "/api/changes.jsonld") return LD(provChanges(await changes(db, 100)));
   if (p === "/api/catalog") return LD(catalog(now));
   if (p === "/openapi.json") return new Response(JSON.stringify(openapi()), { headers: { "content-type": "application/openapi+json; charset=utf-8", "cache-control": "public, max-age=3600", "access-control-allow-origin": "*" } });
+  if (p === "/api/outcomes") {  // COVERAGE-1: the goals the platform's managers read, computed per request
+    const m = await metrics(db, now);
+    return J({ ok: true, measured_at: new Date(now).toISOString(), metrics: [
+      { id: "programmes", value: m.programmes, direction: "up", unit: "programmes" },
+      { id: "citations_resolved_share", value: m.citations_resolved_share, direction: "up", unit: "share" }] });
+  }
   if (p === "/api/metrics") return J({ ok: true, ...(await metrics(db, now)) });
   if (p === "/api/freshness") { const f = freshness(await checkedMap(db), now); return J(f, f.ok ? 200 : 503); }
   if (p === "/feed.json") return new Response(JSON.stringify(jsonFeed(await grades(db), await changes(db, 50))), { headers: { "content-type": "application/feed+json; charset=utf-8", "cache-control": "public, max-age=900" } });

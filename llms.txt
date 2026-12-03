@@ -6,10 +6,10 @@ Every hour the beat checks the programmes checked longest ago, resolves their ci
 
 ## Live
 
-- [What Works](https://what-works.ultrastable.org/): the running system
-- [Health report](https://what-works.ultrastable.org/health): the result of its last tick
-- [Statements](https://what-works.ultrastable.org/claims.json): what it states, and the endpoint behind each statement
-- [llms.txt](https://what-works.ultrastable.org/llms.txt): the index the running system serves, with every route it answers
+- [What Works](https://what-works.ultrastable.app/): the running system
+- [Health report](https://what-works.ultrastable.app/health): the result of its last tick
+- [Statements](https://what-works.ultrastable.app/claims.json): what it states, and the endpoint behind each statement
+- [llms.txt](https://what-works.ultrastable.app/llms.txt): the index the running system serves, with every route it answers
 
 ## Start here
 

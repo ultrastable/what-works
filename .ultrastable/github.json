@@ -1,7 +1,7 @@
 {
  "repo": "ultrastable/what-works",
  "description": "What Works: a living atlas of what works in public policy, every programme graded by its trials and re-graded as evidence lands.",
- "homepage": "https://what-works.ultrastable.org",
+ "homepage": "https://what-works.ultrastable.app",
  "topics": [
   "autonomous-system",
   "cloudflare-workers",

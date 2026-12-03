@@ -13,13 +13,13 @@ metadata:
     - cloudflare-workers
     - ultrastable
   links:
-    - url: "https://what-works.ultrastable.org"
+    - url: "https://what-works.ultrastable.app"
       title: "Live"
       icon: web
-    - url: "https://what-works.ultrastable.org/health"
+    - url: "https://what-works.ultrastable.app/health"
       title: "Health report"
       icon: dashboard
-    - url: "https://what-works.ultrastable.org/claims.json"
+    - url: "https://what-works.ultrastable.app/claims.json"
       title: "What it states"
       icon: docs
     - url: "https://github.com/ultrastable/what-works"

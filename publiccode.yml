@@ -2,7 +2,7 @@
 publiccodeYmlVersion: "0"
 name: "What Works"
 url: "https://github.com/ultrastable/what-works"
-landingURL: "https://what-works.ultrastable.org"
+landingURL: "https://what-works.ultrastable.app"
 platforms:
   - web
 developmentStatus: stable
@@ -25,5 +25,5 @@ description:
     features:
       - "Every hour the beat checks the programmes checked longest ago, resolves their citations, searches two indexes for new trials and reviews, reads them in under the verbatim-quote guard, recomputes every grade and logs each move with its reason, with no person in the middle"
       - "Runs as Cloudflare Worker ultrastable-what-works, deployed from this repository's main by the Ultrastable platform"
-      - "Reports its health at https://what-works.ultrastable.org/health"
-      - "Lists what it states, and the endpoint behind each statement, at https://what-works.ultrastable.org/claims.json"
+      - "Reports its health at https://what-works.ultrastable.app/health"
+      - "Lists what it states, and the endpoint behind each statement, at https://what-works.ultrastable.app/claims.json"
